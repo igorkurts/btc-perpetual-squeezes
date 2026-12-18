@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# matplotlib cache
+.matplotlib-cache/
+.matplotlib/
+
+# Everything the scripts write (rebuilt by reproduction/reproduce.py and by the notebooks)
+outputs/
+
+# Yahoo Finance series: not redistributed; the scripts download them on the first run
+data/external/yahoo/
+data/external/metals/metals_futures_yahoo.csv
+
+# Raw Binance download cache (ZIPs; rebuilt by data/download/download_btc_monthly.py)
+data/raw/
+
+# Backup copies that the data correction scripts create when they write
+data/_pre_*/
+*_pre_alignment_*

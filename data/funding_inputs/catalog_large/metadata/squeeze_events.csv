@@ -1,0 +1,19 @@
+slug,title,type,split,event
+2024-01-03_1145,large cascade,long,TRAIN,2024-01-03 11:00:00
+2024-01-03_1210,large cascade,short,TRAIN,2024-01-03 12:00:00
+2024-01-09_2115,large cascade,long,TRAIN,2024-01-09 21:00:00
+2024-01-12_2155,large cascade,long,TRAIN,2024-01-12 22:00:00
+2024-02-27_0140,large cascade,short,TRAIN,2024-02-27 01:00:00
+2024-02-28_1650,large cascade,short,TRAIN,2024-02-28 17:00:00
+2024-02-28_1720,large cascade,long,TRAIN,2024-02-28 17:00:00
+2024-03-05_1955,large cascade,short,TRAIN,2024-03-05 20:00:00
+2024-03-15_0305,large cascade,long,TRAIN,2024-03-15 03:00:00
+2024-04-12_1830,large cascade,long,TRAIN,2024-04-12 18:00:00
+2024-05-20_2305,large cascade,short,TRAIN,2024-05-20 23:00:00
+2024-08-05_0055,large cascade,long,TRAIN,2024-08-05 01:00:00
+2024-10-01_1945,large cascade,long,TRAIN,2024-10-01 20:00:00
+2024-10-15_1430,large cascade,long,TRAIN,2024-10-15 14:00:00
+2024-11-01_1420,large cascade,long,TRAIN,2024-11-01 15:00:00
+2025-02-25_0655,large cascade,long,TRAIN,2025-02-25 07:00:00
+2025-07-10_2035,large cascade,short,TEST,2025-07-10 21:00:00
+2025-10-10_2120,large cascade,short,TEST,2025-10-10 21:00:00

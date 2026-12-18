@@ -1,0 +1,6 @@
+news,type,split,reason
+2025-07-11,short,TEST,same cascade as the 10 Jul news (10 Jul 20:35); counted once
+2025-07-14,short,TEST,no cascade in the news direction with Q ≥ 1% and M ≥ 1% on the news days
+2025-10-26,short,TEST,no cascade in the news direction with Q ≥ 1% and M ≥ 1% on the news days
+2025-11-04,long,TEST,no cascade in the news direction with Q ≥ 1% and M ≥ 1% on the news days
+2025-12-17,short,TEST,no cascade in the news direction with Q ≥ 1% and M ≥ 1% on the news days

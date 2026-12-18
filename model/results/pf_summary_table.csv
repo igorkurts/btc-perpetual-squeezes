@@ -1,0 +1,14 @@
+item,value
+test,B — reverse engineering of the volatility particle filter
+n_TEST_hours_scored,4409
+liquidation_trigger_tau (TRAIN quantile),0.00360 (q80)
+panic_frac_active TRAIN/TEST,0.20/0.14
+loglik_OOS M0/M1/M2/M3,18776.7 / 18762.1 / 18683.4 / 18646.6
+delta_loglik vs M0 (M1/M2/M3),-14.6 / -93.3 / -130.1
+phi (M0 learned),0.956 (half-life 15.3 h)
+GAMMA (M0),0.079
+ACF z^2 outside the band /48 (M0/M3),1/1
+Ljung-Box z^2 lag24 p (M0/M3),0.501/0.030
+nu(z) t-MLE (M0/M3),3.19/2.95
+robustness M0 LAGGED panic (loglik; vs M0/M1),18765.2 (-11.5 vs M0 / +3.1 vs M1)
+CONCLUSION,"M0 wins: largest OOS log-likelihood and well-calibrated residual (Ljung-Box z^2 does not reject; SD(z)~1). Removing the shock (M1), shortening the half-life (M2) or switching to a Gaussian DLM (M3) WORSENS it -> the final step has to be a particle filter with half-life (phi) fed by OID×Volume; the naive Gaussian DLM underestimates the vol and blurs the regime transition."

@@ -1,0 +1,97 @@
+{
+ "train_bars": 156735,
+ "frac_no_drop": 0.532223179251603,
+ "iota_mean": -1.5945509848101658,
+ "iota_sd": 2.2055035500503077,
+ "skewness": 0.01567490359248175,
+ "kurtosis": 0.2801168380565433,
+ "ks": 0.009777008874128024,
+ "corr_logV": 0.8498712348376796,
+ "corr_logdrop": 0.9321575104013947,
+ "squeezes": [
+  {
+   "squeeze": "05/03/24 15:55",
+   "type": "long",
+   "split": "TRAIN",
+   "iota_max": 5.91359265622683,
+   "percentile": 0.9994407845383745
+  },
+  {
+   "squeeze": "05/03/24 19:30",
+   "type": "long",
+   "split": "TRAIN",
+   "iota_max": 6.305639480817325,
+   "percentile": 0.9996590149624235
+  },
+  {
+   "squeeze": "19/03/24 22:50",
+   "type": "long",
+   "split": "TRAIN",
+   "iota_max": 3.673434787731313,
+   "percentile": 0.9904251401448504
+  },
+  {
+   "squeeze": "05/08/24 00:55",
+   "type": "long",
+   "split": "TRAIN",
+   "iota_max": 7.057612201826041,
+   "percentile": 0.9998772453864725
+  },
+  {
+   "squeeze": "05/08/24 06:00",
+   "type": "long",
+   "split": "TRAIN",
+   "iota_max": 5.290205363461366,
+   "percentile": 0.9987042568572091
+  },
+  {
+   "squeeze": "19/12/24 14:40",
+   "type": "long",
+   "split": "TRAIN",
+   "iota_max": 4.187225608582974,
+   "percentile": 0.9949125032393579
+  },
+  {
+   "squeeze": "22/04/25 21:35",
+   "type": "short",
+   "split": "TRAIN",
+   "iota_max": 6.036501438570481,
+   "percentile": 0.9995089815458897
+  },
+  {
+   "squeeze": "10/07/25 20:35",
+   "type": "short",
+   "split": "TEST",
+   "iota_max": 6.838628819813927,
+   "percentile": 0.9998226877804602
+  },
+  {
+   "squeeze": "24/08/25 19:30",
+   "type": "long",
+   "split": "TEST",
+   "iota_max": 5.865991921590903,
+   "percentile": 0.9993998663338652
+  },
+  {
+   "squeeze": "10/10/25 21:20",
+   "type": "long",
+   "split": "TEST",
+   "iota_max": 5.813859335072023,
+   "percentile": 0.9993589481293561
+  },
+  {
+   "squeeze": "10/12/25 20:45",
+   "type": "long",
+   "split": "TEST",
+   "iota_max": 3.3527921467493447,
+   "percentile": 0.9859104982473369
+  },
+  {
+   "squeeze": "17/12/25 15:35",
+   "type": "long",
+   "split": "TEST",
+   "iota_max": 4.007686614807093,
+   "percentile": 0.9935485630890517
+  }
+ ]
+}

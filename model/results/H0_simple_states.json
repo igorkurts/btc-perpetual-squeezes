@@ -1,0 +1,23 @@
+{
+ "criterion": "12 candles with P(state) >= 0.9; the 12-candle SD closest to the SD of the state",
+ "windows": {
+  "Calm": {
+   "start": "2024-08-25 18:00:00",
+   "end": "2024-08-25 18:55:00",
+   "sd_pb": 7.400034041593019,
+   "n_windows": 19217
+  },
+  "Intense": {
+   "start": "2024-07-04 10:25:00",
+   "end": "2024-07-04 11:20:00",
+   "sd_pb": 18.768929733485255,
+   "n_windows": 3
+  },
+  "Volatile": {
+   "start": "2024-08-05 19:25:00",
+   "end": "2024-08-05 20:20:00",
+   "sd_pb": 58.89875938220337,
+   "n_windows": 6
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "which": "lean",
+  "loglik_OOS": 18761.6,
+  "phi": 0.9638,
+  "half_life_h": 18.81,
+  "gamma": -0.0021,
+  "sigma_v": 0.2829,
+  "mu": -11.109,
+  "nu_z": 3.143,
+  "std_z": 1.0857,
+  "acf2_outside_band": 1,
+  "LB_z2_lag24_p": 0.5483,
+  "LB_z2_lag12_p": 0.5326,
+  "LB_z2_lag48_p": 0.9312
+}

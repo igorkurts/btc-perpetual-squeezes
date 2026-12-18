@@ -1,0 +1,13 @@
+slug,title,type,split,event,start,end,didactic_score
+2024-03-05_long_squeeze,ATH rejected and long liquidation,long,TRAIN,2024-03-05 15:55:00,2024-03-04,2024-03-06 23:00:00,
+2024-03-05_long_squeeze2,ATH rejected and long liquidation,long,TRAIN,2024-03-05 19:30:00,2024-03-04,2024-03-06 23:00:00,
+2024-03-19_long_squeeze,Rebound after long liquidation,long,TRAIN,2024-03-19 22:50:00,2024-03-18,2024-03-20 23:00:00,
+2024-08-05_long_squeeze,Crypto Black Monday,long,TRAIN,2024-08-05 00:55:00,2024-08-04,2024-08-06 23:00:00,
+2024-08-05_long_squeeze2,Crypto Black Monday,long,TRAIN,2024-08-05 06:00:00,2024-08-04,2024-08-06 23:00:00,
+2024-12-19_long_squeeze,BTC below 100k and longs liquidated,long,TRAIN,2024-12-19 14:40:00,2024-12-18,2024-12-20 23:00:00,
+2025-04-22_short_squeeze,BTC rally and shorts liquidated,short,TRAIN,2025-04-22 21:35:00,2025-04-21,2025-04-23 23:00:00,
+2025-07-10_short_squeeze,Bears lose US$460M,short,TEST,2025-07-10 20:35:00,2025-07-09,2025-07-11 23:00:00,
+2025-08-24_long_squeeze,Sunday flash crash,long,TEST,2025-08-24 19:30:00,2025-08-23,2025-08-25 23:00:00,
+2025-10-10_long_squeeze,10/10: historic long cascade,long,TEST,2025-10-10 21:20:00,2025-10-09,2025-10-11 23:00:00,
+2025-12-10_long_squeeze,Post-Fed drop and longs liquidated,long,TEST,2025-12-10 20:45:00,2025-12-09,2025-12-11 23:00:00,
+2025-12-17_long_squeeze,Drop with concentrated longs,long,TEST,2025-12-17 15:35:00,2025-12-16,2025-12-18 23:00:00,

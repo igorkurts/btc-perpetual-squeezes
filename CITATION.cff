@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, figures or data, please cite the thesis."
+title: "Squeezes em futuros perpétuos de Bitcoin"
+type: software
+authors:
+  - family-names: Gusev
+    given-names: Igor
+license:
+  - MIT
+  - CC-BY-NC-SA-4.0
+url: "https://teses.usp.br/teses/disponiveis/45/45133/tde-13112026-125402/pt-br.html"
+repository-code: "https://github.com/igorkurts/btc-perpetual-squeezes"
+date-released: 2026-11-26
+keywords:
+  - bitcoin
+  - perpetual futures
+  - short squeeze
+  - liquidation cascade
+  - funding rate
+  - open interest
+  - hidden Markov model
+  - particle filter
+preferred-citation:
+  type: thesis
+  title: "Squeezes em futuros perpétuos de Bitcoin"
+  authors:
+    - family-names: Gusev
+      given-names: Igor
+  year: 2026
+  thesis-type: "Master's thesis (MSc in Statistics)"
+  institution:
+    name: "Instituto de Matemática e Estatística, Universidade de São Paulo (IME-USP)"
+    city: "São Paulo"
+    country: BR
+  url: "https://teses.usp.br/teses/disponiveis/45/45133/tde-13112026-125402/pt-br.html"
