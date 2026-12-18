@@ -16,7 +16,7 @@ Code, data and figures for a master's thesis in Statistics (IME-USP) on squeezes
 
 *Panel (a) is a squeeze: the price falls, contracts close and volume jumps at the same time. Panels (b) to (e) are moves that are not squeezes.*
 
-**Start here:** three notebooks, in the order of the thesis: [Market and data](notebooks/01_market_and_data.ipynb), [Theory](notebooks/02_theory.ipynb), [Results](notebooks/03_results.ipynb). They explain each figure, with short formulas and the thesis tables, and rebuild the figures from the code. Each has an `.html` copy next to it that opens in a browser, animations included.
+**Start here:** three notebooks, in the order of the thesis: [Market and data](notebooks/01_market_and_data.ipynb), [Theory](notebooks/02_theory.ipynb), [Results](notebooks/03_results.ipynb). They explain each figure, with short formulas and the thesis tables, and rebuild the figures from the code. To read them in the browser, animations included: [igorkurts.github.io/btc-perpetual-squeezes](https://igorkurts.github.io/btc-perpetual-squeezes/).
 
 **Reproduce in 3 commands** (Python 3.14):
 
@@ -48,7 +48,7 @@ A squeeze is a liquidation cascade. The price moves one way, leveraged positions
 
 ## A few figures
 
-The three notebooks ([Market and data](notebooks/01_market_and_data.ipynb), [Theory](notebooks/02_theory.ipynb), [Results](notebooks/03_results.ipynb)) go through all 54 figures, each with a line on what it shows. GitHub displays them with the images; the `.html` copies in [`notebooks/`](notebooks/) are the same pages, to download and open in a browser.
+The three notebooks ([Market and data](notebooks/01_market_and_data.ipynb), [Theory](notebooks/02_theory.ipynb), [Results](notebooks/03_results.ipynb)) go through all 54 figures, each with a line on what it shows. GitHub displays them with the images, and the same pages open in the browser at [igorkurts.github.io/btc-perpetual-squeezes](https://igorkurts.github.io/btc-perpetual-squeezes/).
 
 | | |
 |---|---|
